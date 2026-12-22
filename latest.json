@@ -1,0 +1,15 @@
+{
+    "version":  "1.1.0",
+    "publishedAt":  "2026-12-22T20:23:01+08:00",
+    "notes":  "v1.1.0：修复科技树前置连线与 Rank 解锁进度提示；新增启动时检查更新；Windows 与 Android 均为已签名原生版。",
+    "windows":  {
+                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.1.exe",
+                    "size":  23311952,
+                    "sha256":  "c956ae5bf7e99377643faf4215a360eb868a1ef74725541006131f24aa027365"
+                },
+    "android":  {
+                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.1.apk",
+                    "size":  21975657,
+                    "sha256":  "027c6837bb06f8127e0342160e75b5829c232ba1390ebea21487f36c60fcb875"
+                }
+}
