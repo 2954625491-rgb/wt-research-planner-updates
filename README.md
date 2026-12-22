@@ -7,3 +7,7 @@
 - `wt-research-planner-v1.1.apk`：Android 原生版
 
 应用不会自动安装更新：Windows 需用户确认，Android 下载后交给系统安装器确认。
+
+
+this is an ai program i made it for warthunder tech-tree calculate
+If this bothers you, then don't download it.
