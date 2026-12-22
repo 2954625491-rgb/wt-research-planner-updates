@@ -10,4 +10,5 @@
 
 
 this is an ai program i made it for warthunder tech-tree calculate
-If this bothers you, then don't download it.
+i will keep update it for everyone who wants to use it
+Hope this makes things a bit easier for you
