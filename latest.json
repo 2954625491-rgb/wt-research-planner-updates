@@ -1,15 +1,15 @@
-{
-    "version":  "1.1.0",
-    "publishedAt":  "2026-12-22T20:23:01+08:00",
-    "notes":  "v1.1.0：修复科技树前置连线与 Rank 解锁进度提示；新增启动时检查更新；Windows 与 Android 均为已签名原生版。",
+﻿{
+    "version":  "1.2.0",
+    "publishedAt":  "2026-12-22T22:41:48+08:00",
+    "notes":  "v1.2.0：接入盲雷真实等级解锁数量，科技树按等级横带对齐并留出间距，卡片/清单/待研发顺序/底栏增加银狮消耗与合计显示；修复 Android 科技树空白与 Windows 英国页空白；继续提供启动时自动更新检查。Windows 与 Android 均为已签名原生版。",
     "windows":  {
-                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.1.exe",
-                    "size":  23311952,
-                    "sha256":  "c956ae5bf7e99377643faf4215a360eb868a1ef74725541006131f24aa027365"
+                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.2.exe",
+                    "size":  23320656,
+                    "sha256":  "b4ba002714234ec775fdc7a86b4b6157ae1ec9d412103aa370da917221243fb9"
                 },
     "android":  {
-                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.1.apk",
-                    "size":  21975657,
-                    "sha256":  "027c6837bb06f8127e0342160e75b5829c232ba1390ebea21487f36c60fcb875"
+                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.2.apk",
+                    "size":  21975726,
+                    "sha256":  "de21150b7452a7ee5edbbed373f3f8be6f6a3e6ca2f062f88b51862aa051014b"
                 }
 }
