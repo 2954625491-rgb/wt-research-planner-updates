@@ -1,15 +1,15 @@
-﻿{
-    "version":  "1.2.0",
-    "publishedAt":  "2026-12-22T22:41:48+08:00",
-    "notes":  "v1.2.0：接入盲雷真实等级解锁数量，科技树按等级横带对齐并留出间距，卡片/清单/待研发顺序/底栏增加银狮消耗与合计显示；修复 Android 科技树空白与 Windows 英国页空白；继续提供启动时自动更新检查。Windows 与 Android 均为已签名原生版。",
+{
+    "version":  "1.4.0",
+    "publishedAt":  "2026-12-23T13:40:19+08:00",
+    "notes":  "v1.4.0：科技树新增金车与特殊载具右侧独立区（金车金色底部、普通特殊车白丝带），移除车辆左上白方块；前置关系只使用显式连线，孤立车辆不再误连；自动规划按研发树从低等级向上、不跳级；Windows 与 Android 双端同步。",
     "windows":  {
-                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.2.exe",
-                    "size":  23320656,
-                    "sha256":  "b4ba002714234ec775fdc7a86b4b6157ae1ec9d412103aa370da917221243fb9"
+                    "url":  "https://github.com/2954625491-RGB/wt-research-planner-updates/releases/latest/download/wt-research-planner-v1.4.exe",
+                    "size":  33710672,
+                    "sha256":  "4891571bc9c89f7316445ca1605852b6c49c51841559596460519edf2f39c69e"
                 },
     "android":  {
-                    "url":  "https://raw.githubusercontent.com/2954625491-RGB/wt-research-planner-updates/main/wt-research-planner-v1.2.apk",
-                    "size":  21975726,
-                    "sha256":  "de21150b7452a7ee5edbbed373f3f8be6f6a3e6ca2f062f88b51862aa051014b"
+                    "url":  "https://github.com/2954625491-RGB/wt-research-planner-updates/releases/latest/download/wt-research-planner-v1.4.apk",
+                    "size":  31572654,
+                    "sha256":  "f889d08beea692481dd7a5c23d1bbb3d5ddd2c0a0ae5f13f8feb9846605bdb07"
                 }
 }
